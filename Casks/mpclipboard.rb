@@ -1,6 +1,6 @@
 cask "mpclipboard" do
-  version "6.1.6"
-  sha256 "3d21f3b25c87e68c91675bd30bb98e784f99a50562248fb71423be80d6303a6a"
+  version "6.1.7"
+  sha256 "cf7fd5f082be9b82b276aaf7c85a33c047d04b890bb5bf5a5790d0ddb8b2cc83"
 
   url "https://github.com/iliabylich/mpclipboard/releases/download/v#{version}/mpclipboard_#{version}_arm64.dmg"
   name "mpclipboard"
